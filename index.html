@@ -1,9 +1,54 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lumivex</title>
-<style>body{background:#f4efe6;color:#2b2620;font:17px/1.6 system-ui,sans-serif;margin:0}main{max-width:680px;margin:0 auto;padding:48px 18px}h1{font-family:Georgia,serif;font-weight:600;font-size:2.4em;margin:0}a{color:#b5762a}</style>
-</head><body><main>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumivex: Mirror Logic Puzzle</title>
+<meta name="description" content="Lumivex is a logic puzzle game for Android: find the hidden mirrors in a stained-glass window from where beams of light go in and come out.">
+<style>
+  :root { --bg: #f4efe6; --ink: #2b2620; --dim: #4f473e; --lead: #3b352f; --amber: #b5762a; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #1d1a17; --ink: #efe8dc; --dim: #c9bfb0; --lead: #8c8174; --amber: #e39b2d; } }
+  body { background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 18px 64px; }
+  h1 { font-family: Georgia, serif; font-weight: 600; font-size: 2.4em; margin: 0; }
+  h2 { font-size: 1.15em; margin: 1.8em 0 0.4em; border-bottom: 2px solid var(--lead); padding-bottom: 4px; }
+  .dim { color: var(--dim); }
+  .lead { font-size: 1.15em; }
+  a { color: var(--amber); }
+  li { margin: 0.3em 0; }
+  .play { display: inline-block; margin: 0.6em 0; padding: 10px 18px; border: 2px solid var(--amber); border-radius: 8px; font-weight: 600; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
 <h1>Lumivex</h1>
-<p>Logic puzzles in light and glass: find the hidden mirrors from where beams of light go in and come out.</p>
-<p><a href="privacy.html">Privacy policy</a></p>
-</main></body></html>
+<p class="dim">Mirror Logic Puzzle · free for Android · by Tame Wolf</p>
+
+<p class="lead">Logic puzzles in light and glass. Mirrors are hidden in a stained-glass window, and your job is to find them from where beams of light go in and come out.</p>
+<p><a class="play" href="https://play.google.com/store/apps/details?id=com.MoldSoft.Lumivex">Get it on Google Play</a></p>
+
+<h2>How it plays</h2>
+<p>Each clue shows where a beam enters the grid, where it leaves, and how many mirrors it hits on the way. Place mirrors, tap a clue to test its beam, and press Check when you think you have it. Every puzzle has exactly one solution and can be solved by pure logic, with no guessing.</p>
+
+<h2>Features</h2>
+<ul>
+  <li>60 puzzles in two worlds: <strong>First Light</strong> (mirrors) and <strong>Shadows</strong> (absorbers that swallow light).</li>
+  <li>A new <strong>daily puzzle</strong> every day, with a streak, a spoiler-free result to share, and an archive of past days to replay.</li>
+  <li>Hints that place the next piece and explain why it must go there.</li>
+  <li>Up to three stars per puzzle, gentle sounds, and a calm stained-glass look.</li>
+  <li>Works fully offline. No ads, no purchases, no accounts.</li>
+  <li>Optional achievements and leaderboards with Google Play Games.</li>
+</ul>
+
+<h2>Your data</h2>
+<p>Lumivex itself collects no personal data. Your progress stays on your phone.</p>
+<p><strong>Why the app may ask for Google Play Games:</strong> if you choose to use Google Play Games, Google shares your Play Games profile (gamer name and avatar) with the game so it can show your achievements and your place on the leaderboards. That is the only reason the game uses it. You can play everything without it.</p>
+<p>From version 1.2, the game also asks Google Play whether age-check laws apply in your region, as some laws require. The answer is not saved or sent anywhere.</p>
+<p>The details are in the <a href="privacy.html">privacy policy</a>, including <a href="privacy.html#delete-data">how to delete your data</a>.</p>
+
+<h2>Contact</h2>
+<p>Questions, feedback or help: <a href="mailto:support@playlumivex.com">support@playlumivex.com</a></p>
+<p class="dim"><a href="privacy.html">Privacy policy</a> · © 2026 Tame Wolf</p>
+</main>
+</body>
+</html>
